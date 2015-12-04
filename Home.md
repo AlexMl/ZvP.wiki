@@ -3,6 +3,6 @@
 
 
 ### You can find information about:
-- Commands 
-- Permissions
+- [[Commands|Commands]]
+- [[Permissions|Permissions]]
  
