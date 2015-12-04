@@ -1,21 +1,26 @@
 # ZombieVsPlayer Commands
 
-| Basic Commands | Description | 
-| -------------- | ----------- |
+
+## Basic Commands
+| Command | Description | 
+| ------- | ----------- |
 | /zvp help | Display all zvp commands  |
 | /zvp reload | Reload the zvp configuration |
 | /zvp status | Display the status of all arenas |
 | /zvp list [Arena|Lobby|Sign|Kit] | List different created objects of the game |
 | /zvp update | Automatically download the latest version from *CURSE NETWORK* and **override** the old one |
 
-| Player Commands | Description | 
-| --------------- | ----------- |
+
+## Player Commands
+| Command | Description | 
+| ------- | ----------- |
 | /zvp join [Arena ID] | Join an arena with command |
 | /zvp leave | Leave the running game |
 
 
-| Arena Commands | Description | 
-| -------------- | ----------- |
+## Arena Commands
+| Command | Description | 
+| ------- | ----------- |
 | /zvp record [duration (in hours)] | **NOT SUPPORTED YET** |
 | /zvp stop | Stop all arenas |
 | /zvp stop [Arena ID] | Stops arena with **Arena ID** |
@@ -23,8 +28,9 @@
 | /zvp removekit [kitname | Removes the kit with the name **kitname** |
 
 
-| Arena Setup Commands | Description | 
-| -------------------- | ----------- |
+## Arena Setup Commands
+| Command | Description | 
+| ------- | ----------- |
 | /zvp add lobby | Add Lobby |
 | /zvp add arena | Add Arena |
 | /zvp add arena polygon | Add polygonal arena |
