@@ -7,6 +7,7 @@
 | /zvp help | Display all zvp commands  |
 | /zvp reload | Reload the zvp configuration |
 | /zvp status | Display the status of all arenas |
+| /zvp status [Arena ID] | Display the status of a specific arena |
 | /zvp list [Arena\|Lobby\|Sign\|Kit] | List different created objects of the game |
 | /zvp update | Automatically download the latest version from *CURSE NETWORK* and **override** the old one |
 
