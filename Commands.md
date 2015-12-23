@@ -7,7 +7,7 @@
 | /zvp help | Display all zvp commands  |
 | /zvp reload | Reload the zvp configuration |
 | /zvp status | Display the status of all arenas |
-| /zvp list [Arena|Lobby|Sign|Kit] | List different created objects of the game |
+| /zvp list [Arena\|Lobby\|Sign\|Kit] | List different created objects of the game |
 | /zvp update | Automatically download the latest version from *CURSE NETWORK* and **override** the old one |
 
 
@@ -21,7 +21,7 @@
 ## Arena Commands
 | Command | Description | 
 | ------- | ----------- |
-| /zvp record [duration (in hours)] | **NOT SUPPORTED YET** |
+| /zvp record [duration (in hours)] | Start a new statistic record that is available for **duration** |
 | /zvp stop | Stop all arenas |
 | /zvp stop [Arena ID] | Stops arena with **Arena ID** |
 | /zvp addkit [kitname] | Adds a new kit with the name **kitname** |
