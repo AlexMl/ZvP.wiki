@@ -26,7 +26,7 @@
 | /zvp stop | Stop all arenas |
 | /zvp stop [Arena ID] | Stops arena with **Arena ID** |
 | /zvp addkit [kitname] | Adds a new kit with the name **kitname** |
-| /zvp removekit [kitname | Removes the kit with the name **kitname** |
+| /zvp removekit [kitname] | Removes the kit with the name **kitname** |
 
 
 ## Arena Setup Commands
